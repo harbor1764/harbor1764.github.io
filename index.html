@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北京5区发暴雨红警_北京暴雨红色预警应对指南_北京五区暴雨预警实时动态</title>
+<meta name="description" content="京象通气象服务发布北京5区发暴雨红警专题页，实时梳理北京五区暴雨红色预警范围、出行避险建议与城市防汛应对要点，帮助市民快速读懂预警信号。">
+<meta name="keywords" content="北京5区发暴雨红警,北京暴雨红色预警,北京五区暴雨预警,暴雨避险指南">
+<meta name="author" content="京象通气象服务">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="北京5区发暴雨红警_北京暴雨红色预警应对指南">
+<meta property="og:description" content="京象通气象服务梳理北京5区发暴雨红警的范围、影响与避险要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d5b8c;
+  --brand-deep:#083b5c;
+  --brand-light:#2e8fc4;
+  --accent:#e2652c;
+  --accent-soft:#fdece2;
+  --ink:#12232e;
+  --ink-soft:#3f5563;
+  --line:#d8e3ea;
+  --bg:#f4f8fb;
+  --bg-alt:#e8f1f7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(13,91,140,.10);
+  --shadow-hover:0 14px 34px rgba(13,91,140,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:64px 0}
+.section-alt{background:var(--bg-alt)}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.1rem);
+  color:var(--brand-deep);
+  letter-spacing:.5px;
+  line-height:1.35;
+  margin-bottom:12px;
+}
+.section-head p{color:var(--ink-soft);font-size:1rem}
+.eyebrow{
+  display:inline-block;
+  font-size:.8rem;
+  letter-spacing:2px;
+  color:var(--brand);
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:4px 14px;
+  margin-bottom:14px;
+}
+
+/* 顶部预警条 */
+.alert-bar{
+  background:linear-gradient(90deg,#a8221a,#d9412f);
+  color:#fff;
+  font-size:.875rem;
+  text-align:center;
+  padding:8px 16px;
+  letter-spacing:.4px;
+}
+.alert-bar strong{font-weight:700}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 0;
+}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--brand-deep);font-size:1.1rem;letter-spacing:.6px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.logo small{display:block;font-size:.68rem;color:var(--ink-soft);font-weight:400;letter-spacing:1.4px}
+.nav-list{display:flex;align-items:center;gap:6px;list-style:none}
+.nav-list a{
+  display:block;padding:8px 12px;border-radius:8px;
+  color:var(--ink-soft);font-size:.94rem;transition:.25s;
+}
+.nav-list a:hover,.nav-list a:focus,.nav-list a.active{
+  background:var(--bg-alt);color:var(--brand-deep);text-decoration:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  width:44px;height:42px;border-radius:10px;cursor:pointer;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(8,59,92,.94),rgba(13,91,140,.86)),url("https://images.unsplash.com/photo-1519692933481-e162a57d6721?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:76px 0 88px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);
+  line-height:1.25;letter-spacing:1px;margin-bottom:18px;
+}
+.hero h1 em{font-style:normal;color:#ffd7b8}
+.hero p{font-size:1.03rem;color:#dbeaf4;max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.hero-tags span{
+  font-size:.83rem;border:1px solid rgba(255,255,255,.42);
+  border-radius:999px;padding:5px 14px;color:#eef7fc;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;
+  cursor:pointer;transition:.25s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c9521f;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);
+  padding:24px;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;color:#fff;margin-bottom:14px;letter-spacing:1px;display:flex;align-items:center;gap:8px}
+.hero-card h2::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff8a5c;box-shadow:0 0 0 4px rgba(255,138,92,.28)}
+.hero-card ul{list-style:none;display:grid;gap:11px}
+.hero-card li{font-size:.9rem;color:#e4f1f9;display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(255,255,255,.20);padding-bottom:9px}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card li b{color:#ffd7b8;font-weight:600;white-space:nowrap}
+
+/* 数据条 */
+.stats{background:var(--white);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:30px 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:.28s;box-shadow:0 2px 10px rgba(13,91,140,.05);
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b8d4e5}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:10px;line-height:1.45}
+.card p{font-size:.93rem;color:var(--ink-soft)}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--bg-alt);color:var(--brand);font-size:1.2rem;font-weight:700;margin-bottom:16px;
+}
+.card-meta{font-size:.78rem;color:#7a8f9c;margin-top:auto;padding-top:14px;letter-spacing:.4px}
+
+/* 区级列表 */
+.district-list{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+.district{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:18px 14px;text-align:center;transition:.25s;cursor:pointer;
+}
+.district:hover,.district.selected{border-color:var(--accent);background:var(--accent-soft)}
+.district b{display:block;font-size:1rem;color:var(--brand-deep)}
+.district span{font-size:.78rem;color:#a8420f;background:#ffe6d6;border-radius:999px;padding:1px 9px;display:inline-block;margin-top:8px}
+.district-detail{
+  margin-top:22px;background:var(--white);border-left:5px solid var(--accent);
+  border-radius:10px;padding:20px 24px;font-size:.94rem;color:var(--ink-soft);
+  min-height:96px;
+}
+.district-detail strong{color:var(--brand-deep)}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:34px;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:26px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand-light);
+}
+.tl-item.hot::before{border-color:var(--accent);background:var(--accent)}
+.tl-time{font-size:.8rem;color:var(--brand);letter-spacing:1px;font-weight:600}
+.tl-item h3{font-size:1rem;margin:4px 0 6px;color:var(--brand-deep)}
+.tl-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* 图文区 */
+.media{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+.media-text h2{font-size:clamp(1.4rem,2.5vw,1.95rem);color:var(--brand-deep);margin-bottom:16px}
+.media-text p{color:var(--ink-soft);font-size:.96rem;margin-bottom:14px}
+.checklist{list-style:none;display:grid;gap:10px;margin-top:8px}
+.checklist li{position:relative;padding-left:28px;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand-light);font-weight:700}
+
+/* 筛选与搜索 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.search-box{flex:1 1 260px;display:flex;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 18px;transition:.25s}
+.search-box:focus-within{border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(46,143,196,.14)}
+.search-box input{border:0;background:transparent;flex:1;padding:9px 6px;font-size:.94rem;color:var(--ink);outline:none;font-family:inherit}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:9px 20px;font-size:.9rem;cursor:pointer;transition:.25s}
+.search-box button:hover{background:var(--brand-deep)}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:7px 16px;font-size:.86rem;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:34px;background:var(--white);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 列表条目 */
+.item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;transition:.25s;margin-bottom:16px;
+}
+.item:hover{box-shadow:var(--shadow);border-color:#b8d4e5}
+.item-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:baseline}
+.item h3{font-size:1.04rem;color:var(--brand-deep)}
+.item .date{font-size:.79rem;color:#7a8f9c;white-space:nowrap}
+.item p{font-size:.92rem;color:var(--ink-soft);margin-top:8px}
+.badge{display:inline-block;font-size:.74rem;background:var(--bg-alt);color:var(--brand);border-radius:6px;padding:2px 10px;margin-right:8px;vertical-align:2px}
+
+/* 点赞/收藏 */
+.action-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.act{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:6px 16px;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;transition:.25s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#a8420f}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:18px 52px 18px 22px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  position:relative;font-family:inherit;line-height:1.5;transition:.2s;
+}
+.faq-q:hover{background:var(--bg-alt)}
+.faq-q::after{
+  content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand-light);transition:.25s;font-weight:400;
+}
+.faq-item.open .faq-q::after{content:"−";color:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding-bottom:18px}
+
+/* 侧栏小工具 */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.tool{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:16px;text-align:center;cursor:pointer;transition:.25s;font-family:inherit;
+  color:var(--ink-soft);font-size:.88rem;
+}
+.tool:hover{border-color:var(--brand-light);color:var(--brand-deep);transform:translateY(-3px)}
+.tool b{display:block;font-size:1.05rem;color:var(--brand);margin-bottom:4px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.32s;z-index:200;
+  box-shadow:0 10px 28px rgba(0,0,0,.22);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:#c8dde9;padding:52px 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.6px}
+.site-footer ul{list-style:none;display:grid;gap:9px}
+.site-footer a{color:#c8dde9}
+.site-footer a:hover{color:#ffd7b8}
+.site-footer p{line-height:1.85;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#9dbccc;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:58px 0 64px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .district-list{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .tools{grid-template-columns:repeat(2,1fr)}
+  .media{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:var(--white);border-bottom:1px solid var(--line);
+    padding:10px 4vw 18px;display:none;box-shadow:0 14px 22px rgba(13,91,140,.10);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:12px 14px;font-size:.98rem}
+  .section{padding:48px 0}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:18px;padding:24px 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .district-list{grid-template-columns:repeat(2,1fr)}
+  .hero h1{letter-spacing:.4px}
+  .item-top{flex-direction:column;gap:4px}
+}
+@media (max-width:420px){
+  .district-list{grid-template-columns:1fr}
+  .tools{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="alert-bar">
+  <strong>暴雨红色预警</strong>：北京5区发暴雨红警，请减少不必要的户外活动，远离低洼路段与河道
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="京象通气象服务首页">
+      <span class="logo-mark" aria-hidden="true">京象</span>
+      <span>京象通气象服务<small>BEIJING WEATHER INTELLIGENCE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#overview" class="active">预警概览</a></li>
+        <li><a href="#districts">五区速查</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#guide">避险指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">北京5区发暴雨红警：读懂红色预警背后的城市防汛行动</h1>
+        <p>北京5区发暴雨红警，是本市暴雨预警体系中最高级别的应急信号。本页由京象通气象服务整理，围绕预警范围、时段变化、出行影响与避险要点展开，帮助市民在强降雨过程中做出更稳妥的日常安排。</p>
+        <div class="hero-tags">
+          <span>红色预警</span>
+          <span>强降雨</span>
+          <span>城市防汛</span>
+          <span>出行提醒</span>
+          <span>低洼路段</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#districts">查看五区情况</a>
+          <a class="btn btn-ghost" href="#guide">阅读避险指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="预警关键信息">
+        <h2>预警关键信息</h2>
+        <ul>
+          <li><span>预警级别</span><b>红色（Ⅰ级）</b></li>
+          <li><span>涉及区域</span><b>北京 5 区</b></li>
+          <li><span>主要影响</span><b>短时强降水</b></li>
+          <li><span>关注重点</span><b>积水与地灾</b></li>
+          <li><span>更新时间</span><b>2026-12-03</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="预警数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>5</b><span>发布红警区域</span></div>
+      <div class="stat"><b>Ⅰ级</b><span>暴雨预警最高等级</span></div>
+      <div class="stat"><b>3小时</b><span>强降雨集中时段</span></div>
+      <div class="stat"><b>24小时</b><span>滚动跟踪更新</span></div>
+    </div>
+  </section>
+
+  <!-- 预警概览 -->
+  <section class="section" id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">OVERVIEW</span>
+        <h2 id="overviewTitle">北京5区发暴雨红警，意味着什么</h2>
+        <p>红色预警是暴雨四级预警中的最高一级。当北京5区发暴雨红警，通常意味着相关区域在较短时间内可能出现极端降水，城市排水、交通运行与山区地质环境都会承受较大压力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">雨</div>
+          <h3>短时雨强大</h3>
+          <p>红色预警对应的降雨往往来得急、落区集中，小时雨强可能明显高于日常降雨。市民在通勤前应留意临近预报，避免在雨势最猛时段穿行下凹式立交桥与隧道。</p>
+          <div class="card-meta">关注：临近预报 · 小时雨强</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">城</div>
+          <h3>城市运行压力上升</h3>
+          <p>当北京五区暴雨预警升至红色，道路积水、地铁站出入口客流管控、公交临时绕行都可能同步出现。提前规划替代路线，比临时改变行程更从容。</p>
+          <div class="card-meta">关注：交通调整 · 排水调度</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">山</div>
+          <h3>山区风险叠加</h3>
+          <p>部分红警区域包含浅山地带，持续降雨会让土壤含水量迅速升高。山洪、滑坡与落石风险随之增加，非必要不进入山区沟谷与涉水景区。</p>
+          <div class="card-meta">关注：地灾隐患 · 沟谷河道</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 五区速查 -->
+  <section class="section section-alt" id="districts" aria-labelledby="districtsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DISTRICTS</span>
+        <h2 id="districtsTitle">五区速查：北京5区发暴雨红警的区域关注点</h2>
+        <p>不同区域的地形、路网与人口密度差异明显，同样一场强降雨带来的影响并不相同。点击下方区域卡片，可查看该区在北京5区发暴雨红警期间的关注重点。</p>
+      </div>
+      <div class="district-list" role="tablist" aria-label="五区预警关注点">
+        <button class="district" data-area="朝阳区" role="tab" aria-selected="true">
+          <b>朝阳区</b><span>红警</span>
+        </button>
+        <button class="district" data-area="海淀区" role="tab" aria-selected="false">
+          <b>海淀区</b><span>红警</span>
+        </button>
+        <button class="district" data-area="丰台区" role="tab" aria-selected="false">
+          <b>丰台区</b><span>红警</span>
+        </button>
+        <button class="district" data-area="门头沟区" role="tab" aria-selected="false">
+          <b>门头沟区</b><span>红警</span>
+        </button>
+        <button class="district" data-area="房山区" role="tab" aria-selected="false">
+          <b>房山区</b><span>红警</span>
+        </button>
+      </div>
+      <div class="district-detail" id="districtDetail" role="tabpanel" aria-live="polite">
+        <strong>朝阳区：</strong>城区东部路网密集，下凹式立交桥与地下通道是降雨期间的重点关注位置。建议通勤族在出门前查看实时路况，尽量避开积水提示路段，骑行与步行时注意井盖与路缘。
+      </div>
+      <div class="tools" aria-label="预警小工具">
+        <button class="tool" data-toast="已为你标记关注区域，后续更新将优先展示"><b>标记关注</b>锁定常去区域</button>
+        <button class="tool" data-toast="近三小时雨情摘要已整理：强降雨集中，请注意短时积水"><b>雨情摘要</b>三小时速览</button>
+        <button class="tool" data-toast="出行提醒已生成：优先选择地面公交主干线，避开下凹路段"><b>出行提醒</b>一键查看</button>
+        <button class="tool" data-toast="避险清单已准备好：证件、药品、充电宝与饮用水"><b>避险清单</b>随身准备</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="section" id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TIMELINE</span>
+        <h2 id="timelineTitle">从预警发布到响应解除的动态时间线</h2>
+        <p>北京5区发暴雨红警并非一个孤立节点，而是从会商研判、信号发布到响应调整的连续过程。以下时间线按事件推进顺序整理，便于回看关键节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item hot">
+          <div class="tl-time">09:40 · 会商研判</div>
+          <h3>加密会商，锁定强降雨落区</h3>
+          <p>气象部门结合雷达回波与地面观测，判断强降雨云团移动路径，初步确定可能达到红色预警标准的区域范围，并与应急、水务、交通等部门同步信息。</p>
+        </div>
+        <div class="tl-item hot">
+          <div class="tl-time">10:25 · 信号发布</div>
+          <h3>北京5区发暴雨红警</h3>
+          <p>红色预警信号正式发布，相关区同步启动应急响应。社区、街道通过多种渠道向居民推送提示，重点提醒低洼院落、地下空间与在建工地加强防范。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">11:10 · 交通调整</div>
+          <h3>部分线路采取临时措施</h3>
+          <p>受降雨影响，个别山区公交线路采取停驶或绕行措施，部分下凹路段设置警示与引导。出行平台同步更新路况，提醒驾驶员不要强行涉水通行。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">12:30 · 排水调度</div>
+          <h3>泵站与抢险力量前置</h3>
+          <p>排水集团在重点区域预置抢险单元，对易积水点位开展巡查。地下车库、下沉广场等空间安排专人值守，及时清掏雨水口，减少短时积水滞留。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">14:05 · 雨势变化</div>
+          <h3>强降雨中心缓慢东移</h3>
+          <p>雷达监测显示强降雨中心逐步移动，部分区域雨强短时减弱，但土壤含水量已趋饱和，山区与河道周边仍需保持警惕，不能因雨停而放松防范。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">16:20 · 滚动提示</div>
+          <h3>持续跟踪，动态调整提示</h3>
+          <p>气象部门继续滚动更新预报结论，提示公众关注傍晚出行时段。北京五区暴雨预警期间，建议优先选择公共交通，并预留更充足的通勤时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 避险指南 -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1428592953211-077101b2021b?auto=format&fit=crop&w=1200&q=70" alt="暴雨天气中城市道路出现积水，行人撑伞绕行低洼路段" loading="lazy" width="1200" height="800">
+        <div class="media-text">
+          <h2>暴雨红警期间的日常避险要点</h2>
+          <p>北京5区发暴雨红警后，最有效的应对不是恐慌，而是把行程安排得更保守一些。减少非必要外出、避开已知积水点、把充电与备用照明提前做好，往往能显著降低风险。</p>
+          <p>对于必须出行的人群，建议优先选择地面公交主干线，避开下凹式立交桥、地下通道与河道沿线道路。驾车遇到积水路段，切勿凭经验判断水深，绕行是最稳妥的选择。</p>
+          <ul class="checklist">
+            <li>出门前查看临近预报与实时路况，预留绕行时间</li>
+            <li>低洼院落、地下空间提前检查挡水与排水设施</li>
+            <li>山区沟谷、涉水景区暂停前往，远离临时边坡</li>
+            <li>备好充电宝、常用药品与少量饮用水</li>
+            <li>关注官方滚动发布，不信谣不传谣</li>
+          </ul>
+          <div class="action-row">
+            <button class="act" data-like="guide">👍 <span class="like-num">1268</span> 有用</button>
+            <button class="act" data-fav>☆ 收藏指南</button>
+            <button class="act" data-copy>🔗 复制本页</button>
+            <button class="act" data-toast="分享提示：可将本页链接转发给家人与同事">↗ 分享</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2 id="newsTitle">北京五区暴雨预警动态资讯</h2>
+        <p>围绕北京5区发暴雨红警，本栏目持续收录与预警变化、城市运行、市民应对相关的资讯摘要。可使用下方搜索与标签筛选，快速定位感兴趣的内容。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="newsSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索资讯</label>
+          <input type="search" id="newsSearch" placeholder="搜索：积水、山区、通勤、排水…">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tag-row" role="group" aria-label="资讯标签筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="预警">预警</button>
+          <button class="tag" data-tag="出行">出行</button>
+          <button class="tag" data-tag="排水">排水</button>
+          <button class="tag" data-tag="山区">山区</button>
+          <button class="tag" data-tag="民生">民生</button>
+        </div>
+      </div>
+      <div id="newsList">
+        <article class="item" data-tag="预警">
+          <div class="item-top">
+            <h3><span class="badge">预警</span>红色预警覆盖五区，强降雨时段相对集中</h3>
+            <span class="date">2026-12-03</span>
+          </div>
+          <p>北京5区发暴雨红警后，气象部门提示本轮强降雨时段相对集中，落区移动较快。公众需关注短时雨强变化，避免在降雨最密集时段进行户外作业与长途骑行。</p>
+          <div class="action-row">
+            <button class="act" data-like="n1">👍 <span class="like-num">342</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-tag="出行">
+          <div class="item-top">
+            <h3><span class="badge">出行</span>下凹路段成关注重点，通勤建议预留时间</h3>
+            <span class="date">2026-12-03</span>
+          </div>
+          <p>城区部分下凹式立交桥在北京五区暴雨预警期间易出现短时积水。交通提示建议驾驶员提前规划替代路线，遇到积水警示标识时主动绕行，不要冒险涉水。</p>
+          <div class="action-row">
+            <button class="act" data-like="n2">👍 <span class="like-num">287</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-tag="排水">
+          <div class="item-top">
+            <h3><span class="badge">排水</span>重点点位提前布防，抢险单元随时待命</h3>
+            <span class="date">2026-12-03</span>
+          </div>
+          <p>排水部门在易积水点位预置移动泵车与抢险人员，对雨水口进行清掏，减少落叶杂物堵塞。地下车库与下沉空间管理方同步检查挡水板与应急照明。</p>
+          <div class="action-row">
+            <button class="act" data-like="n3">👍 <span class="like-num">199</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-tag="山区">
+          <div class="item-top">
+            <h3><span class="badge">山区</span>浅山地带需防范地质灾害滞后性</h3>
+            <span class="date">2026-12-02</span>
+          </div>
+          <p>持续降雨过后，山区土壤含水量饱和，滑坡与落石风险存在滞后效应。北京5区发暴雨红警涉及浅山地带的区域，建议游客调整行程，暂不进入沟谷与临坡路段。</p>
+          <div class="action-row">
+            <button class="act" data-like="n4">👍 <span class="like-num">176</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-tag="民生">
+          <div class="item-top">
+            <h3><span class="badge">民生</span>社区多渠道提醒，重点关注独居老人</h3>
+            <span class="date">2026-12-02</span>
+          </div>
+          <p>部分社区通过公告栏、居民群与上门走访相结合的方式，向居民传递预警信息，重点提醒独居老人与行动不便人群减少外出，并留下应急联系方式。</p>
+          <div class="action-row">
+            <button class="act" data-like="n5">👍 <span class="like-num">241</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-tag="预警">
+          <div class="item-top">
+            <h3><span class="badge">预警</span>预警等级如何区分，红色意味着什么</h3>
+            <span class="date">2026-12-01</span>
+          </div>
+          <p>暴雨预警由低到高分为蓝、黄、橙、红四级。红色为最高级别，通常对应极端降水可能性。理解北京五区暴雨预警的等级含义，有助于公众快速判断应对力度。</p>
+          <div class="action-row">
+            <button class="act" data-like="n6">👍 <span class="like-num">318</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的资讯，换个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于北京5区发暴雨红警的常见问答</h2>
+        <p>把最常被问到的问题集中在这里，方便快速查阅。问答内容随预警形势滚动更新。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">北京5区发暴雨红警，红色预警具体代表什么？</button>
+        <div class="faq-a"><p>红色预警是暴雨预警中的最高等级，通常表示相关区域在较短时间内可能出现极端降水。此时公众应尽量减少外出，避开低洼路段与山区沟谷，并持续关注官方滚动发布的信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">北京五区暴雨预警期间，通勤要注意哪些细节？</button>
+        <div class="faq-a"><p>建议优先选择公共交通，提前查看路况与线路调整信息；驾车遇积水路段应绕行，不要凭经验涉水；步行时注意井盖、路缘与临时围挡，避免在广告牌和大树下停留。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">雨停之后，是否就可以立即恢复正常户外活动？</button>
+        <div class="faq-a"><p>不一定。强降雨结束后，山区地质灾害风险仍可能滞后存在，河道水位也可能继续上涨。北京5区发暴雨红警解除前，建议继续保持谨慎，避免前往沟谷、河道与临坡地带。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家庭可以提前做哪些准备？</button>
+        <div class="faq-a"><p>可提前检查门窗与阳台排水，收好易被风吹落的物品；准备充电宝、手电、常用药品与少量饮用水；低洼院落与地下空间检查挡水设施，并留存社区与物业应急联系方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何辨别网络上的预警信息是否可靠？</button>
+        <div class="faq-a"><p>以气象部门与应急管理部门发布的正式信息为准，注意查看发布时间与更新状态。对于来源不明的截图与旧图，不建议转发；北京5区发暴雨红警的相关进展，应以滚动更新为准。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结语 -->
+  <section class="section" aria-labelledby="closingTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">EDITOR'S NOTE</span>
+        <h2 id="closingTitle">把预警信息变成可执行的日常安排</h2>
+        <p>北京5区发暴雨红警，提醒的不只是天气本身，更是城市与居民之间的协同节奏。提前一小时调整行程，绕开一段积水路，给家中老人打一个电话，这些微小动作叠加起来，就是最实在的防汛准备。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>写给通勤者</h3>
+          <p>在暴雨红色预警下，时间安排要比平时更宽裕。宁可早出门十分钟，也不要在积水中抢一秒。地铁与地面公交主干线通常比自驾更可控，遇到临时管控时也更便于调整。</p>
+          <div class="card-meta">关键词：通勤 · 绕行 · 公共交通</div>
+        </article>
+        <article class="card">
+          <h3>写给社区与家庭</h3>
+          <p>社区可将预警信息转化为更易懂的提示卡，标注周边易积水点与应急电话。家庭成员之间提前约定联络方式，遇到信号不稳时也能减少焦虑，让北京五区暴雨预警期间的互助更顺畅。</p>
+          <div class="card-meta">关键词：社区 · 家庭 · 应急联络</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>京象通气象服务</h3>
+        <p>专注北京地区天气信息整理与风险提示，围绕北京5区发暴雨红警等预警场景，提供清晰、可执行的日常参考。内容以官方发布为准，仅作信息梳理之用。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">预警概览</a></li>
+          <li><a href="#districts">五区速查</a></li>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#guide">避险指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关注</h3>
+        <ul>
+          <li><a href="#news">暴雨红色预警动态</a></li>
+          <li><a href="#faq">五区预警问答</a></li>
+          <li><a href="#guide">低洼路段绕行</a></li>
+          <li><a href="#news">山区地灾提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务提示</h3>
+        <ul>
+          <li>预警信息以官方发布为准</li>
+          <li>紧急情况请拨打应急电话</li>
+          <li>页面内容随形势滚动更新</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 京象通气象服务 · 北京5区发暴雨红警专题页</span>
+      <span>信息整理仅供日常参考，请以权威部门发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "京象通气象服务",
+      "url": "https://www.example.com/beijing-rainstorm-red-alert",
+      "description": "北京5区发暴雨红警专题页，梳理北京五区暴雨预警范围、出行影响与避险要点。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "京象通气象服务",
+      "description": "专注北京地区天气信息整理与风险提示的服务品牌。",
+      "areaServed": "北京"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "北京5区发暴雨红警，红色预警具体代表什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "红色预警是暴雨预警中的最高等级，通常表示相关区域在较短时间内可能出现极端降水，公众应减少外出并关注官方滚动发布。"}
+        },
+        {
+          "@type": "Question",
+          "name": "北京五区暴雨预警期间通勤要注意哪些细节？",
+          "acceptedAnswer": {"@type": "Answer", "text": "优先选择公共交通，提前查看路况与线路调整；驾车遇积水路段绕行，步行注意井盖与临时围挡。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      navList.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 五区切换 */
+  var districts = document.querySelectorAll('.district');
+  var detail = document.getElementById('districtDetail');
+  var areaText = {
+    '朝阳区':'<strong>朝阳区：</strong>城区东部路网密集，下凹式立交桥与地下通道是降雨期间的重点关注位置。建议通勤族在出门前查看实时路况，尽量避开积水提示路段，骑行与步行时注意井盖与路缘。',
+    '海淀区':'<strong>海淀区：</strong>高校与科技园区集中，早晚高峰人流量大。北京5区发暴雨红警期间，建议错峰出行，校园与园区周边注意地下车库入口的挡水措施，避免车辆停在低洼位置。',
+    '丰台区':'<strong>丰台区：</strong>铁路枢纽与多条主干道交汇，短时强降雨可能影响换乘与接驳。出行前关注车站公告与公交绕行信息，尽量预留换乘时间，不在站前广场低洼处长时间停留。',
+    '门头沟区':'<strong>门头沟区：</strong>浅山地形明显，沟谷与临坡道路需重点防范。北京五区暴雨预警升至红色后，非必要不进入山区，驾车途经山路时注意落石提示，不在地质灾害隐患点附近停车。',
+    '房山区':'<strong>房山区：</strong>山地与平原过渡带较长，河道沿线与旅游线路较多。强降雨期间建议暂停涉水游玩，远离河道与临时便道，关注景区关闭与线路停驶信息，合理安排返程时间。'
+  };
+  districts.forEach(function(d){
+    d.addEventListener('click', function(){
+      districts.forEach(function(x){
+        x.classList.remove('selected');
+        x.setAttribute('aria-selected','false');
+      });
+      d.classList.add('selected');
+      d.setAttribute('aria-selected','true');
+      detail.innerHTML = areaText[d.dataset.area] || '';
+    });
+  });
+  districts[0].classList.add('selected');
+
+  /* 工具按钮 Toast */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.dataset.toast); });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var cur = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? cur + 1 : Math.max(cur - 1, 0);
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在本页状态中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.href;
+      function done(){ showToast('链接已复制，可粘贴分享给他人'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link); done();
+        });
+      } else {
+        fallbackCopy(link); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        i.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 资讯筛选与搜索 */
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .item'));
+  var tags = document.querySelectorAll('.tag');
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var tagOk = (activeTag === '全部') || (it.dataset.tag === activeTag);
+      var text = it.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(kw && shown > 0){
+      showToast('找到 ' + shown + ' 条相关资讯');
+    } else if(kw && shown === 0){
+      showToast('未找到匹配资讯，可尝试其他关键词');
+    }
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['overview','districts','timeline','guide','news','faq'];
+  var navLinks = navList.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
